@@ -1,18 +1,18 @@
 {
-    "pub_date":  "2026-11-28T11:57:51Z",
+    "pub_date":  "2026-11-29T05:21:00Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "url":  "https://github.com/huymanhmmo/mipaxo.com/raw/main/downloads/Mipaxo_Setup_v0.6.6.exe",
                                              "portable_url":  "https://github.com/huymanhmmo/mipaxo.com/raw/main/downloads/Mipaxo_v0.6.6_Windows_x64.zip"
                                          }
                   },
-    "sha256_portable":  "C823DBA1B333E92D8E81A1D96B82CD62AEB859099DA4D63685AD5CC34F0B85E7",
+    "sha256_portable":  "A6037AE13386B5277C475550D005F0A224D176A0217AE214B486B8C25C3E59BA",
     "version":  "0.6.6",
     "notes":  "- [MIPAXO BRAND] Unified Mipaxo brand and application naming (v0.6.6)\n- [PROCESS ISOLATION] Strict Mipaxo-owned browser lifecycle isolation\n- [CENTRAL AUTHORITY] Machine policy 1/3/5/10 and Cloudflare central workspace sync",
     "download_url":  "https://github.com/huymanhmmo/mipaxo.com/raw/main/downloads/Mipaxo_Setup_v0.6.6.exe",
     "name":  "Mipaxo v0.6.6",
     "mirror_download_url":  "https://github.com/huymanhmmo/mipaxo.com/raw/main/downloads/Mipaxo_Setup_v0.6.6.exe",
-    "sha256_setup":  "D14004B8CA9DD1E58DE7C5665F1FC068EAEB852DA53FCFB2DF9ED4AF98262B35",
+    "sha256_setup":  "73DD99EDA5DCF5C1533B9814DF416F88437AF3A9DC68F66610143782756A9B4A",
     "portable_url":  "https://github.com/huymanhmmo/mipaxo.com/raw/main/downloads/Mipaxo_v0.6.6_Windows_x64.zip",
     "force_update":  false,
     "mirror_portable_url":  "https://github.com/huymanhmmo/mipaxo.com/raw/main/downloads/Mipaxo_v0.6.6_Windows_x64.zip"
